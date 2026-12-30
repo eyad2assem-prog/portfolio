@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web and content creation projects by Eyad Kassem.">
+  <title>Eyad Kassem | Projects</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme-btn" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Projects</h1>
+
+    <div class="filters">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="content">Content</button>
+    </div>
+
+    <div class="cards">
+      <article class="card" data-category="web">
+        <img src="images/supermarket.jpg" alt="Login page of the supermarket management system" width="800" height="365">
+        <h2>Supermarket Management System</h2>
+        <p>Inventory, sales and purchases with user authentication.</p>
+        <a href="project.html">View details</a>
+      </article>
+
+      <article class="card" data-category="content">
+        <img src="images/gaming.jpg" alt="GG Actully YouTube channel header and logo" width="641" height="295">
+        <h2>GG Actully</h2>
+        <p>A YouTube gaming channel for Arabic-speaking audiences.</p>
+        <a href="https://www.youtube.com/@GGACTULLY">Visit the channel</a>
+      </article>
+
+      <article class="card" data-category="content">
+        <video controls preload="metadata" poster="images/montage.jpg" width="720" height="1280">
+          <source src="videos/montage.mp4" type="video/mp4">
+        </video>
+        <h2>Freelance Media</h2>
+        <p>A short Arabic video about AI. I did the montage myself.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Eyad Kassem</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

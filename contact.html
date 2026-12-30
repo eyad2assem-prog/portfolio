@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a message to Eyad Kassem.">
+  <title>Eyad Kassem | Contact</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+      <button id="theme-btn" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact me</h1>
+    <p>Have a project idea or a question? Write it here.</p>
+    <form id="contact-form" novalidate>
+      <label for="name">Your name</label>
+      <input type="text" id="name">
+      <p class="error" id="name-error"></p>
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <p class="error" id="email-error"></p>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"></textarea>
+      <p class="error" id="message-error"></p>
+      <button type="submit">Send message</button>
+      <p id="success" role="status"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Eyad Kassem</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
